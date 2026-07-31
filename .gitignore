@@ -1,0 +1,29 @@
+# Foundry build artifacts
+cache/
+out/
+broadcast/
+
+# Local / editor
+.cursor/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Personal / submission notes (not part of the shipped contract)
+docs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Coverage / gas reports (regenerable)
+lcov.info
+coverage/
+gas-report.txt
